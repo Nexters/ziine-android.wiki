@@ -55,8 +55,8 @@
   - 이슈를 처리하는 작업자의 이름 Label을 단다.
 
 ### Branch Naming
-- 이슈 네이밍과 동일하게 가져가며 끝에 이슈번호를 붙인다
-   - ex)[docs] 기초 문서작업 #5
+- prefix/이슈 번호
+   - ex)docs/#5
 
 ### PR Convention
 
