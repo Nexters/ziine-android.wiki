@@ -23,4 +23,4 @@ package com.example.ziine.testPackage
 package com.example.ziine.test_ackage
 ```
 
-[Kotlin의 코딩컨벤션](https://kotlinlang.org/docs/coding-conventions.html#naming-rules)(https://kotlinlang.org/docs/coding-conventions.html#naming-rules) 에서는 **camelCase를 허용**하고 있고, [안드로이드의 코딩컨벤션](https://developer.android.com/kotlin/style-guide#package_names)(https://developer.android.com/kotlin/style-guide#package_names) 에서는 **항상 소문자로만 작성**하도록 나와 있으나 팀 내부의 규칙에 따라 카멜 케이스를 허용할 수 있다
+[Kotlin의 코딩컨벤션](https://kotlinlang.org/docs/coding-conventions.html#naming-rules) 에서는 **camelCase를 허용**하고 있고, [안드로이드의 코딩컨벤션](https://developer.android.com/kotlin/style-guide#package_names) 에서는 **항상 소문자로만 작성**하도록 나와 있으나 팀 내부의 규칙에 따라 카멜 케이스를 허용할 수 있다
