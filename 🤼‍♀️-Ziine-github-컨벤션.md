@@ -22,6 +22,7 @@
 | [release]  | 릴리즈                                      |
 | [hotfix]   | 핫픽스                                      |
 
+
 ### Issue Convention
 
 ```markdown
@@ -52,6 +53,10 @@
 - github label
   - prefix 와 동일하게 단다.
   - 이슈를 처리하는 작업자의 이름 Label을 단다.
+
+### Branch Naming
+- 이슈 네이밍과 동일하게 가져가며 끝에 이슈번호를 붙인다
+   - [docs] 기초 문서작업 #5
 
 ### PR Convention
 
