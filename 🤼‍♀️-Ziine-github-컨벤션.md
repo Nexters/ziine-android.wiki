@@ -56,7 +56,7 @@
 
 ### Branch Naming
 - 이슈 네이밍과 동일하게 가져가며 끝에 이슈번호를 붙인다
-   - [docs] 기초 문서작업 #5
+   - ex)[docs] 기초 문서작업 #5
 
 ### PR Convention
 
